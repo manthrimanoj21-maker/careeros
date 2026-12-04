@@ -1,0 +1,8 @@
+{
+  "name": "DishaOS — AI-Powered Career OS",
+  "description": "Personal AI career companion guiding students from Class 10 stream selection to skills, projects, hackathons, and internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
